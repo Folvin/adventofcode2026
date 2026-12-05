@@ -1,4 +1,5 @@
 "use strict";
+Object.defineProperty(exports, "__esModule", { value: true });
 function result(dataset) {
     const entries = getEntriesOfAppearance(dataset);
     const threeMostCommon = [+entries[0][0], +entries[1][0], +entries[2][0]];
