@@ -1,0 +1,3 @@
+[submodule "typescriptquickstart"]
+	path = typescriptquickstart
+	url = https://github.com/Folvin/typescriptquickstart.git
