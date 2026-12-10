@@ -22,5 +22,6 @@
     "exactOptionalPropertyTypes": true,
     "strict": true,
     "noImplicitAny": true,
+    "strictNullChecks": true,
   },
 }
