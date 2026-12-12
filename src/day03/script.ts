@@ -82,7 +82,7 @@ function countSquareRotated(dataset: TTreeMatrix) {
   return squareCount;
 }
 
-function iterateObject<T extends {[K in keyof T]: T[K]}>(objectToIterate: T, cbFunction: (value: T[keyof T], index: keyof T) => void) {
+function iterateObject<T extends object>(objectToIterate: T, cbFunction: (value: T[keyof T], index: keyof T) => void) {
   const keys = Object.keys(objectToIterate).map(Number) as (keyof T)[];
   keys.forEach((k) => {
     cbFunction(objectToIterate[k], k);
